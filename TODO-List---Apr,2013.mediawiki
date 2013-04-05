@@ -1,6 +1,4 @@
 * 修正ideasedit,ideaseditnew,ideasedittop的问题
-:Stat:
 * 扩充支持的API
-:Stat:
 * 正则表达式解析时间戳
-:Stat:Working...
+* 将$url改成数组
