@@ -2,4 +2,4 @@
 * 提报: DGideas
 * Describe: 匿名执行时,cookie.log要求的最低权限为(RWRWRW)
 * Obj: ideasfunc1.php
-* Stat: Waiting...
+* Stat: Done
