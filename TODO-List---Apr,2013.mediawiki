@@ -1,5 +1,0 @@
-* 修正ideasedit,ideaseditnew,ideasedittop的问题
-* 扩充支持的API
-* 正则表达式解析时间戳,Done
-* 将$url改成数组,Done
-* 修正兼容性
