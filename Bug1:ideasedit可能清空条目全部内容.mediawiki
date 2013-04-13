@@ -1,5 +1,0 @@
-* Bug: 1
-* 提报: DGideas
-* 描述: ideasedit函数可能清空条目全部内容
-* 涉及: ideasfunc1.php, MediaWiki
-* 状态: 目前尚不清楚原因
